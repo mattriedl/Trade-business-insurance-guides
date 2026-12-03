@@ -25,6 +25,7 @@ CONTACT_EMAIL = 'contact@tradeinsuranceguide.com'
 ANALYTICS_ID = ''     # GA4 measurement ID, e.g. G-XXXXXXX. Empty = no analytics tag.
 GTM_ID = ''           # Google Tag Manager container ID, e.g. GTM-XXXXXXX
 ADSENSE_CLIENT = ''   # ca-pub-XXXXXXXXXXXXXXXX once AdSense is approved. Empty = ad slots render nothing.
+INDEXNOW_KEY = '06a263fa60b6429a8f5b826dde17a3c0'   # served at /<key>.txt so search engines accept IndexNow submissions
 TODAY = date.today().isoformat()
 # Each page keeps its last-modified date until its content changes (data/lastmod.json), so the sitemap
 # and 'Updated' lines only move when a page really changes.
@@ -395,6 +396,8 @@ def main():
         for u in sorted(set(urls)):
             f.write(f'<url><loc>{BASE_URL}{u}</loc><lastmod>{PAGE_DATES[u]}</lastmod></url>\n')
         f.write('</urlset>\n')
+    with open(os.path.join(OUT, INDEXNOW_KEY + '.txt'), 'w') as f:
+        f.write(INDEXNOW_KEY)
     with open(os.path.join(OUT, 'robots.txt'), 'w') as f:
         f.write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n')
     for stale in set(LASTMOD) - set(PAGE_DATES):
