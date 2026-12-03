@@ -56,21 +56,21 @@ IMG = {
     'dump_truck': 'Dump truck in St. Louis, Missouri.JPEG',
     'tow_truck': '1987 Autocar DK-64 wrecker truck.jpg',
     'food_truck': 'Austin Texas food truck.jpg',
-    'bounce_house': None,
+    'bounce_house': 'Bouncy castle for children.jpg',
     'arborist': '2008-04-21 Tree trimming on Gregson St 2.jpg',
     'hvac': 'HVAC Techs Bring Lasting Impact to rural Panamanian Clinic (9328737).jpg',
-    'electrician': None,
+    'electrician': 'Electrician installing socket.jpg',
     'welder': 'Sparks fly at metal tech 150623-F-CB366-073.jpg',
     'cleaning': 'Floor Stripping and Rewaxing in Frederick Md.jpg',
-    'pressure_washing': None,
+    'pressure_washing': 'Pressure washing Portland Cascade Painting and Restoration - panoramio.jpg',
     'home_care': None,
     'auto_repair': 'DSC 6745 A mechanic sitting on a small wooden stool working on the front suspension of a raised pickup truck in a garage.jpg',
-    'detailing': None,
+    'detailing': 'Fort Bragg hosts 3M Car Detailing Event and Thank You Celebration.jpg',
     'handyman': 'Plumber uses two wrenches to tighten a fitting.jpg',
     'remodel': 'Light Framing Construction Picture.jpg',   # framing photo; caption set to match
-    'flooring': None,
-    'pool': None,
-    'dog_grooming': None,
+    'flooring': 'CLASSEN Verlegung Laminat.jpg',
+    'pool': 'Swimming Pool Construction Grove Center Oak Ridge (8169228522).jpg',
+    'dog_grooming': 'Grooming Poodle.jpg',
 }
 
 

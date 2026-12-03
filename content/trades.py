@@ -35,7 +35,7 @@ TRADES = [
       related=['/insurance-basics/contractor-bonds/', '/trades/pressure-washing-insurance/', '/trades/home-care-business-insurance/']),
 
     T('Pressure Washing', 'pressure-washing-insurance', 'insurance for power washing business',
-      'Coverage for water intrusion, surface damage, chemical runoff and equipment.', img('pressure_washing'), 'Pressure washing a deck',
+      'Coverage for water intrusion, surface damage, chemical runoff and equipment.', img('pressure_washing'), 'Pressure washing a house exterior',
       'Pressure washing looks simple, but the risks are specific: high-pressure water can force its way behind siding and windows, etch concrete, strip paint and send cleaning chemicals into landscaping or storm drains. Equipment theft is another frequent loss.',
       ['Water forced behind siding or through window seals, causing interior damage or mold.', 'Etched concrete, gouged wood decking or stripped paint.',
        'Chemical overspray kills plants or damages cars.', 'A ladder or roof fall while washing gutters or roofs.', 'The trailer-mounted rig or surface cleaner is stolen.'],
