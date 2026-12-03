@@ -5,12 +5,12 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 ## Published
 | Date | Slug | Primary keyword | Volume / KD (cluster) |
 |---|---|---|---|
+| 2026-12-03 | how-to-start-a-cleaning-business | how to start a cleaning business | 4,400 / 10, CPC $10.45 (cleaning business license 880 / 0, CPC $12.72; how to start a commercial cleaning business 590 / 11) |
 | 2026-12-02 | sole-proprietor-general-liability-insurance | sole proprietor general liability insurance | 1,300 / 6-7, CPC $101.55 (sole proprietorship general liability insurance 1,300 / 7) |
 
 ## Backlog
 | Topic | Seed / primary keyword | Notes |
 |---|---|---|
-| How to start a cleaning business | how to start a cleaning business | 4,400 / 10, CPC $10.45 (home cleaning business 4,400 / 10; commercial cleaning business 590 / 11; office cleaning business 590 / 11). Licensing, EIN, insurance and bonds, pricing; link to /trades/cleaning-business-insurance/ |
 | General liability for handymen | general liability insurance for handyman | 1,000 / 1, CPC $87.15. Refresh /trades/handyman-insurance/ instead if it would duplicate |
 | Workers comp and general liability: the difference | workers compensation and general liability insurance | 880 / 7, CPC $97.33 (general liability and workers comp insurance 880 / 7) |
 | Subcontractor general liability insurance | subcontractor general liability insurance | 1,000 / 18, CPC $89.78. What GCs require from subs, AI endorsements, audits |
@@ -27,3 +27,6 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 | How to get a general contractor license | how to get general contractor license | 2,900 / 31. Harder; state-by-state table from licensing boards |
 | General liability insurance in Florida | general liability insurance florida | 1,000 / 0-10, CPC $119.05. Florida licensing insurance requirements (DBPR) |
 | General liability for nonprofits | general liability insurance non profit | 1,300 / 1, CPC $42.69. Off-niche; only with a trade angle (e.g. volunteer build programs) |
+| How to start a window cleaning business | how to start a window cleaning business | 390 / 0, CPC $7.55. Ladder and height risk, insurance exclusions; link to the cleaning article |
+| How to start a gutter cleaning business | how to start a gutter cleaning business | 110 / 0, CPC $26.74. Ladder falls, roof access exclusions |
+| How to start a carpet cleaning business | how much to start a carpet cleaning business | 20 / 0 (carpet cleaning services 40,500 / 24 is commercial intent). Truck-mount equipment, water damage claims |

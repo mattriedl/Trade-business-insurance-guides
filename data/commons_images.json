@@ -138,5 +138,35 @@
   "license": "Public domain",
   "license_url": "",
   "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sparks_fly_at_metal_tech_150623-F-CB366-073.jpg/1280px-Sparks_fly_at_metal_tech_150623-F-CB366-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Blue mop bucket with floral wringer 1.jpg": {
+  "src": "/assets/img/blue-mop-bucket-with-floral-wringer-1.webp",
+  "w": 1100,
+  "h": 825,
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_mop_bucket_with_floral_wringer_1.jpg",
+  "artist": "DracoEssentialis",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Blue_mop_bucket_with_floral_wringer_1.jpg/1280px-Blue_mop_bucket_with_floral_wringer_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Interior of a janitors' closet with mop, bucket, and sink.jpg": {
+  "src": "/assets/img/interior-of-a-janitors-closet-with-mop-bucket-and-sink.webp",
+  "w": 1100,
+  "h": 825,
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_a_janitors%27_closet_with_mop,_bucket,_and_sink.jpg",
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Interior_of_a_janitors%27_closet_with_mop%2C_bucket%2C_and_sink.jpg/1280px-Interior_of_a_janitors%27_closet_with_mop%2C_bucket%2C_and_sink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "Floor cleaner inside Sullivan Hall.jpg": {
+  "src": "/assets/img/floor-cleaner-inside-sullivan-hall.webp",
+  "w": 1100,
+  "h": 825,
+  "page": "https://commons.wikimedia.org/wiki/File:Floor_cleaner_inside_Sullivan_Hall.jpg",
+  "artist": "Ktr101",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Floor_cleaner_inside_Sullivan_Hall.jpg/1280px-Floor_cleaner_inside_Sullivan_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  }
 }

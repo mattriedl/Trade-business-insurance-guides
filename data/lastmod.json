@@ -1,15 +1,19 @@
 {
  "/": {
-  "hash": "1484ac3439252d48fdf14cb30b80fd61be0e5045",
-  "date": "2026-12-02"
+  "hash": "1513096ad50a04f7d0667cd01da2131bd345de98",
+  "date": "2026-12-03"
  },
  "/about/": {
   "hash": "7df09b1bf7cf48939580b17a7ac43fd621a907ea",
   "date": "2026-12-02"
  },
  "/blog/": {
-  "hash": "633bedcfff8bccf8fe143bb3fdbaa7345ab2a5aa",
-  "date": "2026-12-02"
+  "hash": "32824817d900977cf1c64d04cd027bc19b6f5bdd",
+  "date": "2026-12-03"
+ },
+ "/blog/how-to-start-a-cleaning-business/": {
+  "hash": "2c0297d72601e9fd0ef40ee1029dc47e9dbc47a3",
+  "date": "2026-12-03"
  },
  "/blog/sole-proprietor-general-liability-insurance/": {
   "hash": "8d39976ef7f090d66c6aafab4cf376377850e80e",

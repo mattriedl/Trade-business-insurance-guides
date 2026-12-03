@@ -73,5 +73,113 @@
       "/insurance-basics/certificate-of-insurance/",
       "/costs/small-business-insurance-cost/"
     ]
+  },
+  {
+    "slug": "how-to-start-a-cleaning-business",
+    "title": "How to Start a Cleaning Business: Licenses, Insurance and Costs",
+    "seo_title": "How to Start a Cleaning Business: Steps, Costs, Insurance",
+    "h1": "How to Start a Cleaning Business, Step by Step",
+    "description": "How to start a cleaning business the right way: licenses, sales tax, a free EIN, insurance and bond costs for cleaners, and the rules once you hire help.",
+    "excerpt": "Every step to start a home or commercial cleaning business, with what each step costs, published insurance medians for cleaners, and the state rules that change when you hire.",
+    "deck": "Cleaning is one of the cheapest trades to start, but licensing, sales tax, insurance and hiring rules decide whether you keep what you earn. Here is each step, with the official source behind it.",
+    "date": "2026-12-03",
+    "category": "Starting a business",
+    "keywords": [
+      "how to start a cleaning business",
+      "how to start a home cleaning business",
+      "how to start a commercial cleaning business",
+      "cleaning business license",
+      "how much does it cost to start a cleaning business",
+      "how to start a cleaning business with no money",
+      "do you need insurance to start a cleaning business",
+      "how to start a solo cleaning business"
+    ],
+    "image": "Interior of a janitors' closet with mop, bucket, and sink.jpg",
+    "caption": "A janitor&rsquo;s closet with a mop, wringer bucket and utility sink",
+    "faq": [
+      [
+        "Do I need a license to start a cleaning business?",
+        "Most states don&rsquo;t license house or office cleaning, but your city or county may require a general business license, and you may need a DBA and a sales tax permit. Pool, pest control and some restoration work can need their own license."
+      ],
+      [
+        "Do I need insurance to start a cleaning business?",
+        "Usually not by law, but most clients expect general liability and many ask whether you&rsquo;re bonded. Insureon reports median premiums for cleaning businesses of $59 a month for general liability and $9 a month for a janitorial bond. Once you hire, most states require workers&rsquo; comp."
+      ],
+      [
+        "How much does it cost to start a cleaning business?",
+        "There&rsquo;s no reliable published average. An EIN is free and a sole proprietorship needs no filing; insurance, equipment and local fees are the main costs. At Insureon&rsquo;s published cleaning medians, general liability plus a janitorial bond is about $817 a year."
+      ],
+      [
+        "Can I start a cleaning business with no money?",
+        "Close to it. Start as a sole proprietor doing residential work with a portable kit and your own car, get a free EIN, and budget first for liability insurance. Check that your auto policy allows business use."
+      ],
+      [
+        "Is cleaning taxable?",
+        "It depends on the state. Texas, for example, taxes the charge to clean homes, offices and other buildings, and expects maid and janitorial services to collect sales tax. Check with your state tax agency."
+      ],
+      [
+        "Do I have to file 1099s for cleaners I pay?",
+        "For true independent contractors, the IRS Form 1099-NEC threshold is $2,000 for payments made in 2026 (it was $600 before 2026). Cleaners you train, schedule and supply are likely employees, not contractors."
+      ]
+    ],
+    "sources": [
+      [
+        "Insureon: cleaning business insurance and bonding costs",
+        "https://www.insureon.com/cleaning-business-insurance/cost"
+      ],
+      [
+        "IRS: get an employer identification number",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+      ],
+      [
+        "IRS: am I required to file a Form 1099?",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return"
+      ],
+      [
+        "IRS Publication 926: household employer&rsquo;s tax guide",
+        "https://www.irs.gov/publications/p926"
+      ],
+      [
+        "IRS: independent contractor or employee?",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee"
+      ],
+      [
+        "SBA: choose a business structure",
+        "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "SBA: apply for licenses and permits",
+        "https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits"
+      ],
+      [
+        "Texas Comptroller: cleaning and janitorial services",
+        "https://comptroller.texas.gov/taxes/publications/94-111.php"
+      ],
+      [
+        "California DIR: workers&rsquo; compensation employer information",
+        "https://www.dir.ca.gov/dwc/employer.htm"
+      ],
+      [
+        "Florida Division of Workers&rsquo; Compensation: coverage requirements",
+        "https://www.myfloridacfo.com/division/wc/employer/coverage-requirements"
+      ],
+      [
+        "Texas Department of Insurance: workers&rsquo; compensation for employers",
+        "https://www.tdi.texas.gov/wc/employer/index.html"
+      ],
+      [
+        "OSHA: hazard communication",
+        "https://www.osha.gov/hazcom"
+      ],
+      [
+        "BLS Occupational Outlook Handbook: janitors and building cleaners",
+        "https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"
+      ]
+    ],
+    "related": [
+      "/trades/cleaning-business-insurance/",
+      "/insurance-basics/contractor-bonds/",
+      "/contractors/workers-comp-for-small-business/"
+    ]
   }
 ]
