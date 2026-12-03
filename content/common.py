@@ -43,9 +43,37 @@ def a(name, url):
     return f'<a href="{url}" target="_blank" rel="noopener">{name}</a>'
 
 # Photos (Wikimedia Commons file names, keys in data/commons_images.json). Filled in once photos are added.
-IMG = {}
+IMG = {
+    'hero': 'Light Framing Construction Picture.jpg',
+    'construction': 'Light Framing Construction Picture.jpg',
+    'fall': 'Framing fall prevention (9253620155).jpg',
+    'roofer': 'Roofing P9070523.jpg',
+    'painter': 'Exterior Painting Clackamas-Cascade Painting and restoration - panoramio.jpg',
+    'plumber': 'Plumber uses two wrenches to tighten a fitting.jpg',
+    'box_truck': '2016 Hino 338 Box Truck in White, Front Left, 01-21-2023.jpg',
+    'moving_truck': '2016 Hino 338 Box Truck in White, Front Left, 01-21-2023.jpg',
+    'contractor_truck': '2016 Hino 338 Box Truck in White, Front Left, 01-21-2023.jpg',
+    'dump_truck': 'Dump truck in St. Louis, Missouri.JPEG',
+    'tow_truck': '1987 Autocar DK-64 wrecker truck.jpg',
+    'food_truck': 'Austin Texas food truck.jpg',
+    'bounce_house': None,
+    'arborist': '2008-04-21 Tree trimming on Gregson St 2.jpg',
+    'hvac': 'HVAC Techs Bring Lasting Impact to rural Panamanian Clinic (9328737).jpg',
+    'electrician': None,
+    'welder': 'Sparks fly at metal tech 150623-F-CB366-073.jpg',
+    'cleaning': 'Floor Stripping and Rewaxing in Frederick Md.jpg',
+    'pressure_washing': None,
+    'home_care': None,
+    'auto_repair': 'DSC 6745 A mechanic sitting on a small wooden stool working on the front suspension of a raised pickup truck in a garage.jpg',
+    'detailing': None,
+    'handyman': 'Plumber uses two wrenches to tighten a fitting.jpg',
+    'remodel': 'Light Framing Construction Picture.jpg',   # framing photo; caption set to match
+    'flooring': None,
+    'pool': None,
+    'dog_grooming': None,
+}
 
 
 def img(name):
-    """Commons file name for a photo slot; falls back to the generic hero photo."""
-    return IMG.get(name) or IMG.get('hero')
+    """Commons file name for a photo slot, or None (no photo) when no matching photo has been added yet."""
+    return IMG.get(name)

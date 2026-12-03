@@ -86,7 +86,7 @@ GUIDES = [
         'h1': 'Certificate of Insurance: What Contractors Need to Know',
         'deck': 'Before you start a job, many clients will ask for a COI. It takes minutes to get, but the wording on it, and what it doesn&rsquo;t do, matters more than most contractors realize.',
         'crumbs': [('Insurance basics', B), ('Certificates of insurance', None)],
-        'image': img('contractor_truck'), 'caption': 'A contractor&rsquo;s work truck',
+        'image': img('contractor_truck'), 'caption': 'A box truck used for business',
         'sections': [
             ('what', 'What a certificate of insurance is',
              '<p>A certificate of insurance (COI) is a one-page summary showing that your business has insurance: the insurers, policy numbers, policy dates and limits. '
@@ -178,7 +178,7 @@ GUIDES = [
         'h1': 'Workers&rsquo; Compensation Insurance for Small Businesses',
         'deck': 'Workers&rsquo; comp is required in almost every state once you hire, and for trade businesses it is often the most expensive policy. Here is how it works and how premiums are set.',
         'crumbs': [('Contractors', C), ('Workers&rsquo; comp for small business', None)],
-        'image': img('roofer'), 'caption': 'Roofing, one of the higher-risk trades for workers&rsquo; comp',
+        'image': img('fall'), 'caption': 'Fall protection on a framing job',
         'sections': [
             ('what', 'What workers&rsquo; comp covers',
              ul(['<b>Medical care</b> for work-related injuries and illnesses.',

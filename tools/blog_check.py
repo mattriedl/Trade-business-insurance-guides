@@ -69,8 +69,8 @@ def check(slug):
     internal = set(re.findall(r'href="(/[^"#]*)', src))
     if len(internal) < 6:
         probs.append(f'{len(internal)} internal links in the body (need 6+)')
-    if not any(l.startswith('/states/') for l in internal):
-        warns.append('no link to a state page')
+    if not any(l.startswith('/trades/') for l in internal):
+        warns.append('no link to a trade page')
     external = set(re.findall(r'href="(https?://[^"]+)', src)) | {u for _, u in a.get('sources', [])}
     if len(external) < 3:
         probs.append(f'{len(external)} external sources (need 3+)')

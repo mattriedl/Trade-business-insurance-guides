@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "slug": "sole-proprietor-general-liability-insurance",
+    "title": "Sole Proprietor General Liability Insurance: Do You Need It?",
+    "seo_title": "Sole Proprietor General Liability Insurance Guide",
+    "h1": "General Liability Insurance for Sole Proprietors",
+    "description": "Do sole proprietors need general liability insurance? What it covers, how it compares with an LLC, what clients require, and the published median cost.",
+    "excerpt": "Why sole proprietors face unlimited personal liability, whether an LLC replaces insurance, what general liability covers, and what it typically costs.",
+    "deck": "A sole proprietor and the business are legally the same person, so a single damage claim can reach your savings and your truck. Here is how general liability fits in, and what it costs.",
+    "date": "2026-12-02",
+    "category": "Insurance",
+    "keywords": [
+      "sole proprietor general liability insurance",
+      "sole proprietorship general liability insurance",
+      "general liability insurance for sole proprietors",
+      "does a sole proprietor need general liability insurance",
+      "sole proprietor vs llc liability",
+      "how much is general liability insurance for a sole proprietor",
+      "sole proprietor business insurance"
+    ],
+    "image": "Light Framing Construction Picture.jpg",
+    "caption": "A framing crew at work",
+    "faq": [
+      [
+        "Is general liability insurance required for a sole proprietor?",
+        "Usually not by law, though some state and local licensing programs require it. Most clients and general contractors require it before hiring you, and without it a claim can reach your personal assets."
+      ],
+      [
+        "Does an LLC protect me instead of insurance?",
+        "An LLC limits what a claimant can reach in most instances, but it doesn't pay claims, and owners can still be personally responsible for their own negligent work. Insurance pays the claim and your defense."
+      ],
+      [
+        "How much does general liability cost for a sole proprietor?",
+        "Insureon reports a median of $45 a month ($538 a year) for general liability across its small business customers. Sole proprietors in field trades usually pay more, depending on the trade, revenue, limits and claims history."
+      ],
+      [
+        "Does general liability cover my own injuries?",
+        "No. General liability covers injuries to other people. Sole proprietors protect themselves with health, disability or occupational accident insurance, or by electing workers&rsquo; comp where allowed."
+      ],
+      [
+        "Can a sole proprietor get a certificate of insurance?",
+        "Yes. Any business with a general liability policy can request a certificate from its agent or insurer, usually for free."
+      ],
+      [
+        "What limits should a sole proprietor carry?",
+        "$1 million per occurrence and $2 million aggregate satisfies most client and general contractor contracts. Some commercial work requires more."
+      ]
+    ],
+    "sources": [
+      [
+        "SBA: choose a business structure",
+        "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "SBA: get business insurance",
+        "https://www.sba.gov/business-guide/launch-your-business/get-business-insurance"
+      ],
+      [
+        "Insureon: small business insurance costs",
+        "https://www.insureon.com/small-business-insurance/cost"
+      ],
+      [
+        "IRS: independent contractor or employee?",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee"
+      ],
+      [
+        "Florida Division of Workers&rsquo; Compensation: coverage requirements",
+        "https://www.myfloridacfo.com/division/wc/employer/coverage-requirements"
+      ]
+    ],
+    "related": [
+      "/contractors/independent-contractor-insurance/",
+      "/insurance-basics/certificate-of-insurance/",
+      "/costs/small-business-insurance-cost/"
+    ]
+  }
+]

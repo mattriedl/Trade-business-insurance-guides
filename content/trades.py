@@ -259,7 +259,7 @@ TRADES = [
       related=['/trades/auto-repair-shop-insurance/', '/contractors/general-contractor-insurance/', '/insurance-basics/']),
 
     T('Moving Company', 'moving-company-insurance', 'insurance for moving business',
-      'Cargo, auto and liability for movers, plus federal valuation rules.', img('moving_truck'), 'A moving truck',
+      'Cargo, auto and liability for movers, plus federal valuation rules.', img('moving_truck'), 'A box truck of the kind many movers use',
       'Movers are responsible for customers&rsquo; belongings, trucks on the road and crews lifting heavy items all day. Interstate household goods movers also have federal rules about how much they owe customers for loss or damage.',
       ['Furniture or belongings are damaged or lost.', 'Damage to walls, floors and doors at either home.', 'Truck accidents.', 'Back and lifting injuries.', 'Theft from a truck or storage.'],
       [['Commercial auto', 'Moving trucks; federal minimums apply to some carriers', ESS],
@@ -311,7 +311,7 @@ TRADES = [
       related=['/trades/party-rental-insurance/', '/insurance-basics/', '/costs/small-business-insurance-cost/']),
 
     T('Home Improvement Contractor', 'home-improvement-contractor-insurance', 'home improvement contractor insurance',
-      'Insurance for remodelers and renovators, including licensing and lead rules.', img('remodel'), 'A kitchen remodel',
+      'Insurance for remodelers and renovators, including licensing and lead rules.', img('remodel'), 'Framing work on a residential project',
       'Remodelers work inside occupied homes, open walls, and hire subcontractors. That brings property damage, completed-operations, lead and subcontractor risks together on almost every job.',
       ['A sub&rsquo;s mistake floods the home, and the client sues you.', 'Dust or lead exposure during renovation of an older home.', 'Fire from torches, heaters or wiring.', 'Theft of materials and tools from the site.', 'Falls and power tool injuries.'],
       [['General liability with completed operations', 'Damage during and after the job', ESS],

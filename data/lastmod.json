@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "f61c788a75f5c1585ba27956a0d973ae0d0bf153",
+  "hash": "a4820ad6f5a893440c8a8bb3dc38f0757112d330",
   "date": "2026-12-02"
  },
  "/about/": {
@@ -8,7 +8,11 @@
   "date": "2026-12-02"
  },
  "/blog/": {
-  "hash": "2bae72826f5019a9e0048126a912cde21d74ac1f",
+  "hash": "633bedcfff8bccf8fe143bb3fdbaa7345ab2a5aa",
+  "date": "2026-12-02"
+ },
+ "/blog/sole-proprietor-general-liability-insurance/": {
+  "hash": "21d99380e94a5e922eb66b1edbc86346be4288ce",
   "date": "2026-12-02"
  },
  "/contact/": {
@@ -40,7 +44,7 @@
   "date": "2026-12-02"
  },
  "/costs/small-business-insurance-cost/": {
-  "hash": "1e6126f2ac344406782f80703a47efc45f3cc9a2",
+  "hash": "d4de1189147264f6f33feaadb6283633fd960f5f",
   "date": "2026-12-02"
  },
  "/disclaimer/": {
@@ -56,7 +60,7 @@
   "date": "2026-12-02"
  },
  "/insurance-basics/certificate-of-insurance/": {
-  "hash": "dd52c1f712b37c359217db38600e7c336cfefca0",
+  "hash": "15b1e9c704026e5813075e63e3a12eabe253f1c6",
   "date": "2026-12-02"
  },
  "/insurance-basics/contractor-bonds/": {
@@ -76,7 +80,7 @@
   "date": "2026-12-02"
  },
  "/trades/auto-repair-shop-insurance/": {
-  "hash": "f0e3dff3fdb207993832a0c76cb4bf8de0730e02",
+  "hash": "23c68217a1ce17ce6acd2a80558a6f06b7182052",
   "date": "2026-12-02"
  },
  "/trades/cleaning-business-insurance/": {
@@ -112,7 +116,7 @@
   "date": "2026-12-02"
  },
  "/trades/moving-company-insurance/": {
-  "hash": "b1e514c92bee51b3cf2e003e5af7fc095c767fee",
+  "hash": "94275fc9b4d3c82b1c81dd5bfd0e95fab922a11c",
   "date": "2026-12-02"
  },
  "/trades/painting-business-insurance/": {
@@ -140,7 +144,7 @@
   "date": "2026-12-02"
  },
  "/trades/tree-service-insurance/": {
-  "hash": "600f85308fb9b9d70abfab56f9894a4ed81d09e6",
+  "hash": "bb6f733319b9b0a2ffc392a6780870bc4745875f",
   "date": "2026-12-02"
  },
  "/trades/welding-business-insurance/": {
@@ -152,19 +156,19 @@
   "date": "2026-12-02"
  },
  "/trucks/box-truck-insurance/": {
-  "hash": "cc1d27c7fd70db3da6e29de0b85d727a7cc32b17",
+  "hash": "e3fe66412424675aebd776367828a8001aaef52b",
   "date": "2026-12-02"
  },
  "/trucks/dump-truck-insurance/": {
-  "hash": "2227951c2adaa25d20615adec94dc6436197d62e",
+  "hash": "8acc343c1b04886998128da19eaade4c3f1a65da",
   "date": "2026-12-02"
  },
  "/trucks/food-truck-insurance/": {
-  "hash": "014f986db60548ae959878750ab4fc8adc16c029",
+  "hash": "88e9d87734cfb590ba4b22d8c58cce2ce43f6a76",
   "date": "2026-12-02"
  },
  "/trucks/tow-truck-insurance/": {
-  "hash": "cf418f6cd31a4ad7214d318ee63f0f71e9c982b9",
+  "hash": "971f9b7d52d8a59fdd12738239d69012dd824a12",
   "date": "2026-12-02"
  }
 }
