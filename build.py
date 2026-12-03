@@ -353,7 +353,7 @@ def main():
     for g in guides.GUIDES:
         TITLES[g['path']] = (g['nav'], g['card'])
     for t in trades.TRADES:
-        TITLES[t['path']] = (f'{t["name"]} insurance', t['card'])
+        TITLES[t['path']] = (f'{t["name"]} Insurance', t['card'])
     articles = load_blog()
     for a in articles:
         TITLES[a['path']] = (a['display_title'], a['excerpt'])

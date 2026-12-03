@@ -18,7 +18,7 @@ def _guide(guides, prefix):
 
 
 def simple_pages(trades, guides, figure):
-    trade_cards = [(t['path'], f'{t["name"]} insurance', t['card']) for t in trades.TRADES]
+    trade_cards = [(t['path'], f'{t["name"]} Insurance', t['card']) for t in trades.TRADES]
     pages = []
 
     # ------------------------------------------------------------ home

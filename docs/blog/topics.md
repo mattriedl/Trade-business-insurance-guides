@@ -5,6 +5,7 @@ Volumes are monthly US searches, KD is OpenSEO keyword difficulty, CPC is advert
 ## Published
 | Date | Slug | Primary keyword | Volume / KD (cluster) |
 |---|---|---|---|
+| 2026-12-02 | sole-proprietor-general-liability-insurance | sole proprietor general liability insurance | 1,300 / 6-7, CPC $101.55 (sole proprietorship general liability insurance 1,300 / 7) |
 
 ## Backlog
 | Topic | Seed / primary keyword | Notes |
